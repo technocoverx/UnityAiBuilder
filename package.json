@@ -1,0 +1,29 @@
+{
+  "name": "unity-ai-builder-server",
+  "version": "1.0.0",
+  "description": "Render-hosted Node.js API server for Unity AI Builder.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "unity",
+    "ai",
+    "render",
+    "openai",
+    "node"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0"
+  }
+}
